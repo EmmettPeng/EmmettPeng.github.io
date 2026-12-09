@@ -1,5 +1,5 @@
 {
-  "profile": "Microbial ecologist and bioinformatics researcher with a Ph.D. in Ecology from the Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences. I develop reproducible computational approaches for studying microbial interactions, with a focus on ecological networks, metagenomics, metabolic complementarity, and quorum sensing.",
+  "profile": "Microbial ecologist and bioinformatics researcher in the Theoretical Microbial Ecology group at Friedrich Schiller University Jena. I hold a Ph.D. in Ecology from the Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences, and develop reproducible computational approaches for studying microbial interactions, with a focus on ecological networks, metagenomics, metabolic complementarity, and quorum sensing.",
   "cvFile": {
     "href": "/Peng-cv-202609.pdf",
     "label": "Download latest CV",
@@ -11,6 +11,12 @@
     {"date": "2015.09–2019.06", "title": "B.Sc. in Biological Sciences", "place": "China Agricultural University", "detail": "Beijing, China"}
   ],
   "researchExperience": [
+    {
+      "date": "2026–Present",
+      "title": "Theoretical Microbial Ecology Group",
+      "place": "Friedrich Schiller University Jena · Jena, Germany",
+      "detail": "Institute of Microbiology · Cluster of Excellence Balance of the Microverse"
+    },
     {
       "date": "2024.01–Present",
       "title": "Q-SCOPE Development",

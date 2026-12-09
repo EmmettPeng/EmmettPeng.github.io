@@ -16,8 +16,9 @@
     "That started to change when I began graduate training in ecology. Instead of focusing only on molecules and cells, I began thinking about populations, communities, and ecosystems. This also changed the way I understood research. I became interested in how microorganisms, although they exist as individual cells, are also part of much larger systems. The ways they interact, compete, cooperate, communicate, and carry out metabolism connect the microscopic world to the environment around them. Studying microbial communities also showed me that interesting scientific questions rarely fit neatly within a single discipline. Biology often overlaps with chemistry, physics, mathematics, computer science, and even some of the ideas we use to understand social systems.",
     "Looking back, I now think that finding a research direction is about more than choosing a topic. It also means finding the scale and point of view that make the world most interesting to you. You may not see that perspective clearly at the beginning. It often takes shape slowly, as you move from learning answers that are already known to discovering the questions you truly want to ask."
   ],
-  "currentWork": "Right now, I am in a gap period.",
+  "currentWork": "I am currently working with the Theoretical Microbial Ecology group at Friedrich Schiller University Jena. The group is part of the Institute of Microbiology and the Cluster of Excellence Balance of the Microverse.",
   "updates": [
+    {"date": "2026.12", "title": "Joined the Theoretical Microbial Ecology group", "summary": "Started working with the Theoretical Microbial Ecology group at Friedrich Schiller University Jena, within the Institute of Microbiology and the Cluster of Excellence Balance of the Microverse.", "href": "/cv/"},
     {"date": "2026.05", "title": "MEE story-behind", "summary": "Published the story behind our study of read length, metagenome assembly and binning.", "href": "/notes/long-read-metagenomics-story/"},
     {"date": "2026.05", "title": "New paper on Methods in Ecology and Evolution", "summary": "From short to long: The impact of read length on metagenome assembly and binning", "href": "https://doi.org/10.1111/2041-210x.70306"},
     {"date": "2025.11", "title": "Ph.D. defense!", "summary": "Ph.D. thesis:  A Metagenomics-Based Framework for Analyzing Microbial Metabolic and Quorum Sensing Networks (2019-2025)", "href": "/cv/"},
@@ -34,6 +35,7 @@
     {"venue": "iMeta, 2024", "title": "iNAP 2.0: Harnessing metabolic complementarity in microbial network analysis", "authors": "Xi Peng, Kai Feng, Xingsheng Yang, Qing He, Bo Zhao, Tong Li, Shang Wang, Ye Deng*", "href": "https://doi.org/10.1002/imt2.235"}
   ],
   "experience": [
+    {"date": "2026–Present", "title": "Theoretical Microbial Ecology Group", "place": "Friedrich Schiller University Jena · Institute of Microbiology · Balance of the Microverse"},
     {"date": "2024.09–2025.09", "title": "Visiting Ph.D. Student", "place": "Department of Microbiology, Immunology and Transplantation, KU Leuven"},
     {"date": "2019.09–2026.01", "title": "Ph.D. in Microbial Ecology", "place": "Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences"},
     {"date": "2015.09–2019.06", "title": "B.Sc. in Biological Sciences", "place": "China Agricultural University"}
