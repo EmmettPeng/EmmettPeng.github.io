@@ -13,7 +13,7 @@ const DatedList = ({items}) => <div className="dated-list">{items.map(item => <a
     <p className="muted">{item.place}</p>
     {item.detail && <p className="cv-detail">{item.detail}</p>}
     {item.bullets && <ul className="cv-bullets">{item.bullets.map(bullet => <li key={bullet}>{bullet}</li>)}</ul>}
-    {item.links && <p className="cv-entry-links">{item.links.map(link => <a key={link.label} href={link.href}>{link.label}</a>)}</p>}
+    {item.links && <p className="cv-entry-links">{item.links.map((link, index) => <span key={link.label}><a href={link.href}>{link.label}</a>{index < item.links.length - 1 && ', '}</span>)}</p>}
   </div>
 </article>)}</div>;
 
