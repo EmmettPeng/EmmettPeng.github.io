@@ -22,6 +22,8 @@ Kai Feng, **Xi Peng**, Zheng Zhang, Songsong Gu, Qing He, Wenli Shen, Zhujun Wan
 
 ## Other contributions
 
+Qing He, **Xi Peng**, Wenli Shen, Bo Zhao, Kai Feng, Danrui Wang, Xingsheng Yang, Weiguo Hou, Zhiyi Wang, Wenbin Du, Wenhui Zhang, Fangru Li, Yidi Zhang, Wanming Hai, Yuxuan Sun, Shang Wang*, Ye Deng*. (2026) The expansion of closely co-occurring partners facilitates methanogen adaptation to high temperatures. *Journal of Environmental Sciences*. [**Link**](https://doi.org/10.1016/j.jes.2026.105897)
+
 Tong Li, Kai Feng, Shang Wang, Xiongfeng Du, Jingjing Li, Songsong Gu, Bo Zhao, Xingsheng Yang, **Xi Peng**, Qing He, Yingcheng Wang, Danrui Wang, Jie Wang, Zhihan Wang, Mingqian Liu, Juanjuan Xiao, Jianan Men, Decai Jin, Jingwei Zhang, Ye Deng*. (2026) Integrating digital PCR and metagenomics to quantify potential soilborne bacterial pathogens in urban ecosystem. *Journal of Hazardous Materials*. [**Link**](https://doi.org/10.1016/j.jhazmat.2026.142312)
 
 Xingsheng Yang, Bo Zhao, Kai Feng, Jie Wang, Mingqian Liu, **Xi Peng**, Qing He, Yanjuan Lu, Hassan Waseem, Shang Wang, Mari-Karoliina H Winkler, Joana Falcão Salles, Ye Deng*. (2026) Microbial synthesis structures organic compound composition in anaerobic digestion. *ISME Journal*. [**Link**](https://doi.org/10.1093/ismejo/wrag036)
